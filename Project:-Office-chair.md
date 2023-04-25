@@ -20,7 +20,8 @@ AC:
  * TBD recline feature
  * Seat made from edge glued pieces, carved for my butt
    * new skill
-   * new tool, "
+   * new tool "Sweep gouge"
+   * new tool "flap disc" https://www.harborfreight.com/power-tools/grinding-cutting-wheels/flap-discs/4-1-2in/4-12-in-x-78-in-36-grit-type-29-flap-disc-with-plastic-backing-and-ceramic-grain-58587.html
  * seat skirted with 2x0.5" material
  * back made from a series of 1x3 slats, matched to my back
  * arms made from 1x4" stock
