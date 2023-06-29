@@ -26,10 +26,12 @@ General Lists and ideas
     * roman ogee bit
     * https://www.amazon.com/Yonico-13183q-Edging-Molding-Router/dp/B00V7AQBN2 if I don't have
   * Polyurethane finish
-  * Clean and polish key
-  * mount with brass screws
-    * two inches long, to secure to wall through plaque
-    * head 1/8" inch wide
+  * Clean and polish bell
+  * drill and counter sink holes, under bell, for mounting
+     * use whatever wood screw I already have.
+  * mount bell with brass screws
+    * #6, solid brass, round head
+    * https://www.homedepot.com/p/Everbilt-6-3-4-in-Slotted-Round-Head-Wood-Screws-6-Pack-24331/202705795
 
 * CW Key Cleanup
   * Simple square of "charactered hardwood"
